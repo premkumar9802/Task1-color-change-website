@@ -1,0 +1,32 @@
+portcal and port number 
+ssh 22
+nfs 2049
+ftp 21 
+http 18
+https 443
+
+
+500 record are connected in hosted 
+
+how to change the one ec2 instance to another region using  without ami 
+
+
+
+ec2 volume type 
+5 different 
+general purpose 
+throught put ST1
+cold hdd SC1
+magnetic 
+provisional IO1/2
+
+lets 
+macie
+aws glue
+
+
+ec2
+s3
+iam
+vpc
+rds

@@ -1,0 +1,68 @@
+Auto deployment of web application 
+
+code deploy
+code pipeline -- Devops
+
+ec2 - server
+s3 - storage
+vpc - private cloud
+load Balancing - traffic manage 
+auto scaling - scaling
+sns - notification
+cloud watch - monitor 
+
+2 ec2
+1 s3 bucket
+application 
+dev user -- admin--cli 
+
+2 roles --ec2 to s
+
+
+
+
+1 ec2 2 inctance 
+iam user
+ cli-----security cerendieently set cli 
+attach polici
+admi acess
+creat usedr 
+
+roles 
+create roles 
+aws serive
+code deploy 
+set role name 
+
+
+action 
+
+
+
+s3
+create bucket 
+acl enable 
+dosable all public
+enable versioning 
+encryption disable 
+
+
+take dev ip connect putty
+sudo su 
+aws configure 
+aws s3 ls 
+
+
+vi appspec.yml
+content 
+insert mode 
+i
+esc shift ; --- for save
+quit 
+vi index.html
+
+
+
+sae certificate
+
+
